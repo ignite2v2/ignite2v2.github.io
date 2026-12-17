@@ -50,7 +50,7 @@
        "region_name": "Gravesite Plain",
        "regions": [ 4000, 4100, 4300, 4301, 6800, 6801, 6804, 6805, 6806, 6810, 6815, 6820 ],
        "bosses": [
-         { "boss": "[23] Ghostflame Dragon", "place": "", "flag_id": 2045440800 },
+         { "boss": "[23] Ghostflame Dragon", "place": "Gravesite Plains", "flag_id": 2045440800 },
          { "boss": "[21] Blackgaol Knight", "place": "Western Nameless Mausoleum", "flag_id": 2046410800 },
          { "boss": "[25] Chief Bloodfiend", "place": "Rivermouth Cave", "flag_id": 43000800 },
          { "boss": "[21] Demi-Human Swordmaster Onze", "place": "Belurat Gaol", "flag_id": 41000800 },
@@ -65,7 +65,7 @@
        "region_name": "Scadu Altus",
        "regions": [ 2100, 2101, 2102, 4001, 4101, 6900, 6901, 6902, 6904, 6905, 6906, 6920, 6960 ],
        "bosses": [
-         { "boss": "[27] Ghostflame Dragon", "place": "", "flag_id": 2049430800 },
+         { "boss": "[27] Ghostflame Dragon", "place": "Outside Reprimand", "flag_id": 2049430800 },
          { "boss": "[27] Ralva the Great Red Bear", "place": "", "flag_id": 2049450800 },
          { "boss": "[28] Rugalea the Great Red Bear", "place": "", "flag_id": 2044470800 },
          { "boss": "[25] Dryleaf Dane", "place": "", "flag_id": 2049440800 },
@@ -97,7 +97,7 @@
        "region_name": "Cerulean Coast",
        "regions": [ 2200, 6830, 6835 ],
        "bosses": [
-         { "boss": "[26] Ghostflame Dragon", "place": "", "flag_id": 2048380850 },
+         { "boss": "[26] Ghostflame Dragon", "place": "Cerulean Coast", "flag_id": 2048380850 },
          { "boss": "[24] Dancer of Ranah", "place": "Southern Nameless Mausoleum", "flag_id": 2046380800 },
          { "boss": "[26] Demi-Human Queen Marigga", "place": "", "flag_id": 2046400800 },
          { "boss": "[28] Putrescent Knight", "place": "Stone Coffin Fissure", "flag_id": 22000800, "rememberance": 22 }
@@ -131,7 +131,7 @@
        "region_name": "Ancient Ruins of Rauh",
        "regions": [ 6940, 6941 ],
        "bosses": [
-         { "boss": "[32] Divine Beast Dancing Lion", "place": "", "flag_id": 2046460800 },
+         { "boss": "[32] Divine Beast Dancing Lion", "place": "Ancient Rauh", "flag_id": 2046460800 },
          { "boss": "[32] Romina, Saint of the Bud", "place": "Church of the Bud", "flag_id": 2044450800, "rememberance": 21 }
        ],
        "dlc": 1
